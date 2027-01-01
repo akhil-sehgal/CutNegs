@@ -4,22 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>CutNegs</title>
         <item>
-            <title>2.0.1</title>
-            <pubDate>Thu, 31 Dec 2026 20:06:52 -0700</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <title>2.1.0</title>
+            <pubDate>Fri, 01 Jan 2027 15:21:30 -0700</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[CutNegs 2.0.1 — build 9
+            <description sparkle:format="plain-text"><![CDATA[CutNegs 2.1.0 — build 10
 
-Clicking the CutNegs Dock icon now reopens the window after it has been closed, and deminiaturizes or unhides it cleanly without creating duplicate windows.
-Fixed crop-only processing animations (when black-and-white inversion is off) on mixed-aspect scans such as portrait photos of landscape slides — no more double-exposure ghosting or clipped intermediate frames.
-Crop engine, export files, and original-scan protection are unchanged.
+New: Export ready-to-share Final images (16-bit TIFF, JPEG, PNG, or original formats) with crop, straightening, and optional B&W inversion baked in, alongside non-destructive Editable images.
+Editable PNGs now stay PNG with embedded XMP metadata, and LZW-compressed TIFFs open cleanly out of the box.
+Editable B&W RAW exports now set Adobe Monochrome automatically, and derived TIFF, JPEG, and PNG exports preserve camera, GPS, and descriptive metadata.
+Fixed filename collisions when a folder contains same-stem files with different extensions (such as scan.tif and scan.jpg).
+Added smart colour-folder detection to keep B&W inversion off by default on colour rolls, and enabled automatic update checks on launch.
 ]]></description>
-            <enclosure url="https://github.com/akhil-sehgal/CutNegs/releases/download/v2.0.1/CutNegs-2.0.1-9.dmg" length="56877102" type="application/octet-stream" sparkle:edSignature="6E5uBc7CYhPK3a/ZrZppULg0b3AB24etRmyo18ughjgaJWXJcJigK2WpgvoE18WdcAenQWg5xDeUEWIsZuNsBA=="></enclosure>
+            <enclosure url="https://github.com/akhil-sehgal/CutNegs/releases/download/v2.1.0/CutNegs-2.1.0-10.dmg" length="56962468" type="application/octet-stream" sparkle:edSignature="JwG9wm/XAcusIMmalOJ4ST+FNbjG6sQR2oS+Hk/UK5eREkILmYs+YHknZmvHBI43spd6LZC9GemTgZGDnZ75Bg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4Fl3tsKG3g8okI+aDTmNkYi+RV5MbCVTXdYmxnAulNhPCqEIZF2t1XgS98ajbcMNdaNEYOyakV8YINXB1coEDQ==
-length: 1672
+edSignature: jgVimgsysVUht62JEinPWC9/+RzO33RDcwpPGsBH1j1HGOIYFXOmjCy8eSvXJQVjiP38Xko+IhkB794Pb8ndCA==
+length: 1949
 -->
