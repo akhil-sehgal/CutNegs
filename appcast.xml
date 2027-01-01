@@ -4,25 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>CutNegs</title>
         <item>
-            <title>1.0.0</title>
-            <pubDate>Thu, 05 Nov 2026 22:38:36 +0000</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>2.0.0</title>
+            <pubDate>Thu, 31 Dec 2026 16:33:27 -0700</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[CutNegs 1.0.0 — build 6
+            <description sparkle:format="plain-text"><![CDATA[CutNegs 2.0.0 — build 8
 
-A focused, three-step setup for folders, film size and adjustments.
-Consistent spacing, quicker transitions and a camera-inspired step counter.
-Improved completion layout, editor selection and draggable prepared folder.
-Restored subtle shimmer and texture, with macOS 14-compatible shader builds.
-Black-and-white inversion starts off for new preferences; existing choices remain saved.
-Crop processing and export implementation are unchanged.
+New local neural crop engine: works across 35mm, medium format, slides and flatbed scans with no calibration step.
+Redesigned light paper interface with live processing prints and fan results.
+Improved black-and-white tone inversion calibrated for RAW + XMP in Lightroom and positive 16-bit TIFF export.
+Added Olympus (.ORF) and monochrome/LinearRaw DNG scan support.
+All processing stays local on your Mac; original scans remain untouched.
 ]]></description>
-            <enclosure url="https://github.com/akhil-sehgal/CutNegs/releases/download/v1.0.0/CutNegs-1.0.0-6.dmg" length="41100549" type="application/octet-stream" sparkle:edSignature="S1qnvPw0yhMAS8ocUNvxi0a/Y99drKxLqgbE1snOioABBuLt/Hgqet+L4puY/JdVgdcR8336+ykXEkdn9A2eBQ=="></enclosure>
+            <enclosure url="https://github.com/akhil-sehgal/CutNegs/releases/download/v2.0.0/CutNegs-2.0.0-8.dmg" length="56862870" type="application/octet-stream" sparkle:edSignature="UeuMtWbNnt7o8tgzX0f/QmuxpJXF5mpqL38mdNRQvQhRUtTrmTI5xGBul4d/5pwCwa7tvmU++ORTb+gNFXXMAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oLI3Osy6Fci7drt0PWLQr9MNmgei3RgFgnrmDGGG9twsCRKMfEevuqy0dQblpKbPh6t7NKMmcY0Cu5Ir6P9/BA==
-length: 1674
+edSignature: RTIdFPtSe7jHUwf5z8cVWFoEgSR0hi2YMzU7XYVD0Gyh85lIyQOokl7CKReGG8H9FfVNNpAWfaoU3DnX571zBg==
+length: 1672
 -->
